@@ -1,33 +1,19 @@
-# Library Management System
+# 💡 Bulb Toggle Project
 
-A simple Library Management System built using JavaScript.
+A simple JavaScript DOM project that toggles a bulb ON and OFF when the button is clicked.
 
 ## Features
+- Toggle bulb using `classList.toggle()`
+- Change button text (ON/OFF)
+- Simple HTML, CSS, and JavaScript
+- Beginner-friendly DOM manipulation project
 
-- Add a book
-- Borrow a book
-- Return a book
-- View available books
-
-## Concepts Used
-
-- Objects
-- Arrays
-- Functions
-- this keyword
-- find()
-- filter()
-- Boolean values
+## Technologies Used
+- HTML5
+- CSS3
+- JavaScript (DOM)
 
 ## How to Run
-
-1. Open `library.js` in VS Code.
-2. Run it using Node.js:
-
-```bash
-node library.js
-```
-
-## Author
-
-Naresh Jena
+1. Clone the repository.
+2. Open `index.html` in your browser.
+3. Click the button to turn the bulb ON and OFF.
